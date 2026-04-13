@@ -163,7 +163,7 @@ export default {
       return Response.redirect("https://github.com/ading2210/gh-large-releases");
 
     let path_parts = path.split("/");
-    if (path_parts.length != 6) {
+    if (path_parts.length < 6) {
       return new Response("404 not found - bad url path", { status: 404 });
     }
 
